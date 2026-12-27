@@ -1,0 +1,19 @@
+.DS_Store
+
+### Xcode, Swift ###
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+build/
+
+### The Apple team of each one (README.md) ###
+Signing.local.xcconfig
+
+### Claude Code: the shared configuration is versioned, what is personal is not ###
+.claude/settings.local.json
+.claude/worktrees/
+CLAUDE.local.md
+
+### Recordings of trips ###
+recordings/

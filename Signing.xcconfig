@@ -1,0 +1,2 @@
+// The team that signs the app is not in the repository: each one writes theirs in the file below (README.md).
+#include? "Signing.local.xcconfig"
